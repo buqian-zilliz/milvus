@@ -28,7 +28,7 @@ const (
 	globalIDAllocatorSubPath  = "gid"
 	globalTSOAllocatorKey     = "timestamp"
 	globalTSOAllocatorSubPath = "tso"
-	defaultMaxArrayCapacity   = 4096
+	defaultMaxArrayCapacity   = 100000
 )
 
 func checkGeneralCapacity(ctx context.Context, newColNum int,
