@@ -73,7 +73,7 @@ const (
 	// enableMultipleVectorFields indicates whether to enable multiple vector fields.
 	enableMultipleVectorFields = true
 
-	defaultMaxArrayCapacity = 4096
+	defaultMaxArrayCapacity = 100000
 
 	defaultMaxSearchRequest = 1024
 
